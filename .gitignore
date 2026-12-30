@@ -1,0 +1,8 @@
+# derleme ciktisi
+/target
+
+# QEMU / hata ayiklama ciktilari
+qemu_*.txt
+cmd_in.txt
+test1.s
+{1}

@@ -1,0 +1,19 @@
+[package]
+name = "crabos"
+version = "0.1.0"
+edition = "2021"
+description = "Saf Rust ile yazilmis, QEMU'da test edilen minimal x86_64 cekirdegi"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+overflow-checks = false
+debug = false
+strip = "debuginfo"
+incremental = false
+
+[profile.dev]
+opt-level = 1
+panic = "abort"
